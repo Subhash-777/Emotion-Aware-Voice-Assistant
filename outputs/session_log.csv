@@ -1,0 +1,31 @@
+event_type,timestamp,zone,confidence,rms,latency_ms,turn,tts_text,audio_file,is_speech
+start,1774513210.193372,NEUTRAL,0.0,0.0,0.0,0,,,True
+zone_change,1774513249.9175127,ENGAGE,0.7230039972289389,0.028290893882513046,210.5712000047788,0,,,True
+tts,1774513252.9538746,ENGAGE,0.7230039972289389,0.0,0.0,1,You seem a little quiet — want to explore something interesting?,D:\Speech_Processing\emotion_assistant\outputs\response_audio_turn_001.wav,True
+zone_change,1774513253.954107,CALM_DOWN,0.43110352709851646,0.021532932296395302,181.89500000153203,0,,,True
+tts,1774513254.906431,CALM_DOWN,0.43110352709851646,0.0,0.0,2,Take a breath — there's no rush here.,D:\Speech_Processing\emotion_assistant\outputs\response_audio_turn_002.wav,True
+zone_change,1774513261.6447985,NEUTRAL,0.6928814415956461,0.11233146488666534,255.12580000213347,0,,,True
+tts,1774513263.697528,NEUTRAL,0.6928814415956461,0.0,0.0,3,"Great, we're in a good flow. Keep going.",D:\Speech_Processing\emotion_assistant\outputs\response_audio_turn_003.wav,True
+zone_change,1774514164.0774982,CALM_DOWN,0.927208286270357,0.017056340351700783,430.0488000008045,0,,,True
+tts,1774514167.277115,CALM_DOWN,0.927208286270357,0.0,0.0,4,Let's slow down and work through this step by step.,D:\Speech_Processing\emotion_assistant\outputs\response_audio_turn_004.wav,True
+zone_change,1774514192.8966334,NEUTRAL,0.8831934466549215,0.003245886182412505,455.5746999976691,0,,,True
+tts,1774514197.0565805,NEUTRAL,0.8831934466549215,0.0,0.0,5,You're doing well. What's next on your mind?,D:\Speech_Processing\emotion_assistant\outputs\response_audio_turn_005.wav,True
+zone_change,1774514197.576941,CALM_DOWN,0.5848619592290328,0.007946640253067017,376.57279999984894,0,,,True
+tts,1774514200.7002769,CALM_DOWN,0.5848619592290328,0.0,0.0,6,You're doing fine. Let's approach this more calmly.,D:\Speech_Processing\emotion_assistant\outputs\response_audio_turn_006.wav,True
+zone_change,1774514203.3453412,NEUTRAL,0.784017548920955,0.011018620803952217,543.6915999889607,0,,,True
+tts,1774514206.0851235,NEUTRAL,0.784017548920955,0.0,0.0,7,Steady pace — I'm following you.,D:\Speech_Processing\emotion_assistant\outputs\response_audio_turn_007.wav,True
+zone_change,1774514207.774877,CALM_DOWN,0.7644184614634062,0.011517544277012348,429.64439999195747,0,,,True
+tts,1774514210.7669652,CALM_DOWN,0.7644184614634062,0.0,0.0,8,No pressure at all. Let's simplify.,D:\Speech_Processing\emotion_assistant\outputs\response_audio_turn_008.wav,True
+zone_change,1774514251.067173,NEUTRAL,0.4891811981792147,0.0188169926404953,535.6335000105901,0,,,True
+tts,1774514254.036281,NEUTRAL,0.4891811981792147,0.0,0.0,9,Good balance. Let's continue.,D:\Speech_Processing\emotion_assistant\outputs\response_audio_turn_009.wav,True
+zone_change,1774514255.38941,CALM_DOWN,0.9646343743124266,0.004169142805039883,563.8483999937307,0,,,True
+tts,1774514258.8696668,CALM_DOWN,0.9646343743124266,0.0,0.0,10,Deep breath. We'll figure this out together.,D:\Speech_Processing\emotion_assistant\outputs\response_audio_turn_010.wav,True
+zone_change,1774514259.6966217,ENGAGE,0.7452294145781975,0.06340992450714111,451.6890000086278,0,,,True
+zone_change,1774514263.8436852,CALM_DOWN,0.8258856250773652,0.03662491962313652,579.9477999971714,0,,,True
+tts,1774514266.424749,ENGAGE,0.7452294145781975,0.0,0.0,11,Let's try something different. What topic excites you most?,D:\Speech_Processing\emotion_assistant\outputs\response_audio_turn_011.wav,True
+tts,1774514271.3673608,CALM_DOWN,0.8258856250773652,0.0,0.0,12,Take a breath — there's no rush here.,D:\Speech_Processing\emotion_assistant\outputs\response_audio_turn_012.wav,True
+zone_change,1774514295.077498,NEUTRAL,0.692714373927338,0.010165933519601822,444.513199996436,0,,,True
+tts,1774514299.3270638,NEUTRAL,0.692714373927338,0.0,0.0,13,"Great, we're in a good flow. Keep going.",D:\Speech_Processing\emotion_assistant\outputs\response_audio_turn_013.wav,True
+zone_change,1774514299.4171026,CALM_DOWN,0.8098361348522903,0.0062044537626206875,676.0906999988947,0,,,True
+tts,1774514302.2579064,CALM_DOWN,0.8098361348522903,0.0,0.0,14,Let's slow down and work through this step by step.,D:\Speech_Processing\emotion_assistant\outputs\response_audio_turn_014.wav,True
+zone_change,1774514321.1813865,NEUTRAL,0.875782001628803,0.004238803405314684,594.9510999926133,0,,,True

@@ -1,0 +1,32 @@
+{
+  "task": "3-class zone classification",
+  "zones": {
+    "0_ENGAGE": "arousal < -0.20",
+    "1_NEUTRAL": "-0.20 <= arousal <= +0.35",
+    "2_CALM_DOWN": "arousal > +0.35"
+  },
+  "best_model": "SVC_RBF",
+  "production_file": "models/zone_classifier.pkl",
+  "all_results": {
+    "LinearSVC": {
+      "train_acc": 0.8253,
+      "test_acc": 0.6416,
+      "test_bacc": 0.5921,
+      "gap": 0.1837
+    },
+    "LogisticReg": {
+      "train_acc": 0.8251,
+      "test_acc": 0.64,
+      "test_bacc": 0.5979,
+      "gap": 0.1851
+    },
+    "SVC_RBF": {
+      "train_acc": 0.8846,
+      "test_acc": 0.6693,
+      "test_bacc": 0.615,
+      "gap": 0.2153
+    }
+  },
+  "baseline_acc": 0.5152,
+  "note": "Direct zone classification. Balanced accuracy used as primary metric due to CALM_DOWN class dominance (~54%)."
+}
